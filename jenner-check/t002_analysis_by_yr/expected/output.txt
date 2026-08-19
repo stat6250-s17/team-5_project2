@@ -1,0 +1,72 @@
+
+SchoolCode  CourseCode
+----------  ----------
+   3331600        2480
+   3334232        2480
+   3334232        2481
+    110627        2480
+    110627        2483
+    130054        2480
+    134668        2480
+    134668        2483
+    130096        2483
+    130096        2481
+
+SchoolCode  CourseCode
+----------  ----------
+   3331600        2480
+   3331600        2480
+   3334232        2480
+   3334232        2481
+    110627        2480
+    110627        2483
+    130054        2480
+    134668        2480
+    134668        2483
+    130096        2483
+
+... 1 more observations (showing 10 of 11)
+
+                                                  The MEANS Procedure
+
+ Variable                    Sum
+ -------------------------------
+ EnrollNoEthRptd       3.0000000
+ EnrollAmInd           1.0000000
+ EnrollAsian          58.0000000
+ EnrollPacIsl          0.0000000
+ EnrollFilipino       19.0000000
+ EnrollHispanic       25.0000000
+ EnrollAfrAm           6.0000000
+ EnrollWhite          32.0000000
+ EnrollTwoOrMore       5.0000000
+ EnrollTotal         149.0000000
+ EnrollEL              0.0000000
+ -------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                    Sum
+ -------------------------------
+ EnrollNoEthRptd       1.0000000
+ EnrollAmInd           1.0000000
+ EnrollAsian          74.0000000
+ EnrollPacIsl          3.0000000
+ EnrollFilipino       11.0000000
+ EnrollHispanic       31.0000000
+ EnrollAfrAm           4.0000000
+ EnrollWhite          43.0000000
+ EnrollTwoOrMore       2.0000000
+ EnrollTotal         170.0000000
+ EnrollEL              1.0000000
+ -------------------------------
+
+
+schoolCode  Enrollment
+----------  ----------
+    130096          38
+    130054          28
+    130054          16
+    134668          27
+    134668          33
+

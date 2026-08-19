@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_by_yr",
+  "source_file": "STAT6250-02_s17-team-5_project2_data_analysis_by_YR.sas",
+  "source_blob_sha": "3948f6dcd8ceadb736949413db31b3ed594a6208",
+  "source_commit": "74c6272b231aa4a5a2492c3110abd8dc7350a9df",
+  "notes": "The three research-question PROC steps (PROC PRINT of CourseCode by SchoolCode, PROC MEANS sum of ethnicity enrollment columns by dataset, PROC PRINT of Enrollment by SchoolCode) are preserved verbatim. The %include of data_preparation.sas was replaced with small real DATALINES excerpts of the same public CDE files (same approach as t001). Three pre-existing bugs in the original were fixed as mechanical corrections, not logic changes: (1) 'CorseCode' typo corrected to 'CourseCode' (the id/var PROC PRINT would otherwise reference a nonexistent column), (2) 'CoursesTaught14_raw' corrected to 'CoursesTaught14_NCLB_raw' (the dataset name data_preparation.sas actually produces), (3) a missing semicolon after the third question's 'Followup Steps:' comment header, which in real SAS silently swallows the PROC PRINT statement and its data= clause into the comment block until the next semicolon, leaving a bare 'id SchoolCode; var Enrollment; run;' with no data= — added the missing ';' to close the comment where the other two research-question blocks already had one."
+}

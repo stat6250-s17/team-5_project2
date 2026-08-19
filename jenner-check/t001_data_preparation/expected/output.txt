@@ -1,0 +1,21 @@
+
+American_Indian   Asian  Pacific_Islander  Filipino  Hispanic  African_American   White  Two_or_More
+---------------  ------  ----------------  --------  --------  ----------------  ------  -----------
+          0.63%  41.38%             0.94%     9.40%    17.55%             3.13%  23.51%        2.19%
+
+Female_Enrollment  Male_Enrollment
+-----------------  ---------------
+           46.71%           53.29%
+
+  Obs        DistrictName  DistrictAPEnrollment  COUNT
+-----  ------------------  --------------------  -----
+    1  Newark_Unified                       204      1
+    2  Pleasanton_Unified                    64      1
+    3  New_Haven_Unified                     51      1
+
+  Obs            SchoolName  SchoolAPEnrollment  COUNT
+-----  --------------------  ------------------  -----
+    1  Foothill_High                         64      1
+    2  James_Logan_High                      51      1
+    3  Newark_Memorial_High                 204      1
+

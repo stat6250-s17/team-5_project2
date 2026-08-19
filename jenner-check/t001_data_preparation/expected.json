@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T00:05:00Z",
+  "_captured_run_id": "r_f260078f0cc84094808f6ff95d5d8b67",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset DistrictAPTotals has 3 observations and 3 variables.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 8 variables",
+    "NOTE: PROC PRINT completed: 3 observations printed, 3 variables",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
